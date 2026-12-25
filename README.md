@@ -1,11 +1,11 @@
 # 粉象购物省钱管家 · Kimi Plugin
 
-版本 1.1.6 ｜ 维护方：粉象生活 ｜ 官网：https://ai.fenxianglife.com
+版本 1.1.8 ｜ 维护方：粉象生活 ｜ 官网：https://ai.fenxianglife.com
 
 ## 安装
 
-- Kimi Code（CLI / Desktop）：在会话里执行 `/plugins install https://github.com/KT2024/kimi-plugin-fenxiang-saving-assistant`，完成后 `/reload` 或 `/new` 生效。
-- 自定义插件市场：`/plugins marketplace https://github.com/KT2024/kimi-plugin-fenxiang-saving-assistant/raw/main/marketplace.json`。
+- Kimi Code（CLI / Desktop）：在会话里执行 `/plugins install https://github.com/fenxianglife-ai/kimi-plugin-fenxiang-saving-assistant`，完成后 `/reload` 或 `/new` 生效。
+- 自定义插件市场：`/plugins marketplace https://github.com/fenxianglife-ai/kimi-plugin-fenxiang-saving-assistant/raw/main/marketplace.json`。
 - Kimi Work 桌面端：用内置 Plugin Builder 从本仓库地址导入生成个人插件并安装。
 
 ## 提供的三类能力
